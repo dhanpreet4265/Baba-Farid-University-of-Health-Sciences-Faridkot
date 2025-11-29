@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>University Regular Exam – BFUHS Style</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        background: #ffffff;
+    }
+
+    #main-page { display: block; }
+    #prank-page { display: none; }
+
+    .top-bar {
+        background: #0d8a43;
+        color: white;
+        text-align: center;
+        padding: 6px 10px;
+        font-size: 15px;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+        border-bottom: 3px solid #0d8a43;
+    }
+
+    .logo { height: 110px; }
+
+    .title-text { text-align: center; }
+
+    .title-text h1 {
+        margin: 0;
+        font-size: 32px;
+        color: #0d8a43;
+        font-weight: 700;
+    }
+
+    .title-text h3 {
+        color: #c62828;
+        margin-top: 5px;
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    .menu {
+        background: #0d8a43;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-size: 15px;
+        font-weight: 500;
+    }
+
+    .result-title {
+        text-align: center;
+        margin: 40px 0 20px;
+        font-size: 32px;
+        color: red;
+        font-weight: 700;
+    }
+
+    .result-btn {
+        display: block;
+        background: #0d8a43;
+        color: white;
+        width: 450px;
+        max-width: 90%;
+        padding: 15px;
+        margin: 12px auto;
+        text-align: center;
+        border-radius: 6px;
+        font-size: 18px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: 0.25s;
+        cursor: pointer;
+    }
+
+    .result-btn:hover { background: #0b6e35; }
+
+    .footer-img {
+        display: block;
+        margin: 50px auto;
+        max-width: 650px;
+        width: 90%;
+    }
+
+    table {
+        width: 98%;
+        border-collapse: collapse;
+        margin: auto;
+        font-size: 16px;
+    }
+
+    th {
+        background: #198646;
+        color: #fff;
+        padding: 10px;
+        border: 1px solid #bbb;
+    }
+
+    td {
+        padding: 8px;
+        border: 1px solid #ccc;
+    }
+
+    tr:nth-child(even) { background: #d0ffd0; }
+    tr:nth-child(odd) { background: #b7ffb7; }
+
+    .view a {
+        color: #003399;
+        font-weight: bold;
+        text-decoration: none;
+        cursor: pointer;
+    }
+
+    /* ----------- PRANK PAGE ----------- */
+    #prank-page { text-align: center; padding: 20px; }
+
+    .prank-text {
+        font-weight: bold;
+        font-size: 32px;
+        margin: 25px 0;
+    }
+
+    .video-box {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    iframe {
+        width: 70%;
+        max-width: 450px;
+        height: 300px;
+        border-radius: 12px;
+        border: none;
+    }
+
+    .back-btn {
+        margin-top: 20px;
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 6px;
+        background: #0d8a43;
+        color: #fff;
+        text-decoration: none;
+        font-weight: 500;
+        cursor: pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- ========== MAIN COLLEGE RESULT PAGE ========== -->
+<div id="main-page">
+
+    <div class="top-bar">
+        Call: 01639-256232, 256236, 257883, 257884 &nbsp; | &nbsp; Call Timing: 9:30 AM To 4:30 PM
+    </div>
+
+    <div class="header">
+        <img src="https://bfuhs.ac.in/images/LOGO.png" class="logo">
+        
+        <div class="title-text">
+            <h1>Baba Farid University of Health Sciences, Faridkot</h1>
+            <h3>(A State University Established by Govt. of Punjab vide Punjab Act No. 18 of 1998)</h3>
+        </div>
+
+        <img src="https://bfuhs.ac.in/images/GovtPunjabLogo.png" class="logo">
+    </div>
+
+    <div class="menu">
+        <a href="#">HOME</a>
+        <a href="#">ABOUT US</a>
+        <a href="#">ADMINISTRATION</a>
+        <a href="#">ACADEMICS</a>
+        <a href="#">ADMISSION & FEE</a>
+        <a href="#">RESEARCH</a>
+        <a href="#">ONLINE SERVICES</a>
+        <a href="#">INFORMATION CORNER</a>
+        <a href="#">GALLERY</a>
+    </div>
+
+    <div class="result-title">Result : University Regular Exam</div>
+
+    <div class="result-btn" onclick="showPrank()">MBBS 3rd prof Part (II) Nov/Dec 2024, 28/04/25</div>
+    <div class="result-btn" onclick="showPrank()">Result of MBBS 3rd prof Part(I) ND24 Date : 04/04/2025</div>
+    <div class="result-btn" onclick="showPrank()">Check Result BDS MJ-24 Date: 23/12/2024</div>
+
+    <img src="https://bfuhs.ac.in/images/LogoBanner.png" class="footer-img">
+
+    <table>
+    <tr>
+        <th>Sr</th>
+        <th>Result Dated</th>
+        <th>Course</th>
+        <th>Year/Prof</th>
+        <th>Session</th>
+        <th>Notification No.</th>
+        <th>Action</th>
+    </tr>
+
+    <!-- All rows open prank page -->
+    <tr><td>4306</td><td>29-11-2025</td><td>BSc nursing</td><td>6th Sem</td><td>ND-24</td><td>1</td><td class="view"><a onclick="showPrank()">View Result</a></td></tr>
+    <tr><td>4305</td><td>29-11-2025</td><td>BSc Nursing</td><td>4th Sem</td><td>ND-24</td><td>1</td><td class="view"><a onclick="showPrank()">View Result</a></td></tr>
+    <tr><td>4304</td><td>28-11-2025</td><td>BASLP</td><td>3rd Sem</td><td>ND-24</td><td>2</td><td class="view"><a onclick="showPrank()">View Result</a></td></tr>
+    </table>
+
+</div>
+
+<!-- ========== PRANK PAGE ========== -->
+<div id="prank-page">
+
+    <div class="prank-text">
+        Darda Kyu Aw Singh..<br>
+        Hle Ni Aya Result 😂
+    </div>
+
+    <div class="video-box">
+        <iframe 
+            id="prankVideo"
+            src="https://www.youtube.com/embed/zmHTqJHi6ck?autoplay=1&mute=1&loop=1&playlist=zmHTqJHi6ck&controls=0&modestbranding=1&showinfo=0&rel=0"
+            allow="autoplay"
+        ></iframe>
+    </div>
+
+    <div class="prank-text">
+        Sorry Chota Ja Mjak<br>
+        Agge Vi Bhejde Kise Nu Singh 😂
+    </div>
+
+    <div>
+        <span class="back-btn" onclick="showMain()">← Go Back to Result Page</span>
+    </div>
+
+</div>
+
+<!-- ========== JAVASCRIPT ========== -->
+<script>
+    function showPrank() {
+        document.getElementById('main-page').style.display = 'none';
+        document.getElementById('prank-page').style.display = 'block';
+        window.scrollTo(0, 0);
+        playSound();   // Enable audio when prank page opens
+    }
+
+    function showMain() {
+        document.getElementById('prank-page').style.display = 'none';
+        document.getElementById('main-page').style.display = 'block';
+        window.scrollTo(0, 0);
+    }
+
+    function playSound() {
+        const video = document.getElementById("prankVideo");
+        video.src = "https://www.youtube.com/embed/zmHTqJHi6ck?autoplay=1&mute=0&loop=1&playlist=zmHTqJHi6ck&controls=0&modestbranding=1&showinfo=0&rel=0";
+    }
+</script>
+
+</body>
+</html>
